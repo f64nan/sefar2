@@ -1,2 +1,4 @@
 # sefar2
-A Rust lib for optimization
+
+== Todo
+- every dev stage : cargo test, cargo clippy -- -D warnings, cargo fmt --check, cargo nextest run
